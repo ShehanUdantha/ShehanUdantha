@@ -5,7 +5,7 @@
 
 ### 🙋‍♂️ About Me
 
-- 🎓 I'm a Software Engineering graduate at the Sri Lanka Technological Campus.
+- 🎓 I'm a Software Engineering graduate from Sri Lanka Technological Campus.
 - 👀 I’m interested in Mobile, Web and Backend development.
 - 🌱 I’m currently learning Express Js, Prisma and PostgreSQL.
 
